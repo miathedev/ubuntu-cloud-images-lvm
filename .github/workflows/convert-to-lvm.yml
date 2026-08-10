@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
   push:
     branches: [ '**' ]
+  schedule:
+    - cron: '0 0 1 * *'
 
 jobs:
   convert-and-upload:

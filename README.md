@@ -1,6 +1,6 @@
 # Ubuntu Cloud Images LVM Converter
 
-[![Build Status](https://github.com/bpmconsultag/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml/badge.svg)](https://github.com/bpmconsultag/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml)
+[![Build Status](https://github.com/miathedev/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml/badge.svg)](https://github.com/miathedev/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml)
 
 This project provides a script and CI pipeline to convert Ubuntu cloud images to LVM format and publish the result as a GitHub Actions artifact.
 
@@ -9,7 +9,7 @@ This project provides a script and CI pipeline to convert Ubuntu cloud images to
 Pre-built images are available as GitHub Actions artifacts from the latest workflow run.
 Download the image for your Ubuntu version from the **Artifacts** section at the bottom of the latest run:
 
-**[Download latest build artifacts →](https://github.com/bpmconsultag/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml)**
+**[Download latest build artifacts →](https://github.com/miathedev/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml)**
 
 | Image | Artifact name |
 | ----- | ------------- |
@@ -102,8 +102,8 @@ The CI pipeline automatically:
 
 ### Latest Release
 
-- [Releases](https://github.com/bpmconsultag/ubuntu-cloud-images-lvm/releases/latest)
-- [All Releases](https://github.com/bpmconsultag/ubuntu-cloud-images-lvm/releases)
+- [Releases](https://github.com/miathedev/ubuntu-cloud-images-lvm/releases/latest)
+- [All Releases](https://github.com/miathedev/ubuntu-cloud-images-lvm/releases)
 
 ---
 
