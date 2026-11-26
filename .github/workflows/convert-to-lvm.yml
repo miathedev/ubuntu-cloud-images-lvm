@@ -27,7 +27,7 @@ jobs:
             lvm_file: "lvm-ubuntu-26.04v3.qcow2"
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install dependencies
         run: |
@@ -56,7 +56,7 @@ jobs:
           ./convert-image-to-lvm.sh ${{ matrix.image_file }} ${{ matrix.lvm_file }}
 
       - name: Upload LVM image artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.lvm_file }}
           path: ${{ matrix.lvm_file }}
