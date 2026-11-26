@@ -29,7 +29,17 @@ See the documentation under /usr/share/doc/ in the image for full license and co
 
 This image is not endorsed by or affiliated with Canonical Ltd.
 
+## Origin
+
+This project was originally published under [@bpmconsultag](https://github.com/bpmconsultag)
+(the original repository and org. is no longer public, so the public git history starts here).
+It is licensed under GPL-3.0 — see [LICENSE](LICENSE). Forking and modification are
+permitted under that license as long as the license and copyright notices are
+retained, which this repository does.
+
 ## Disclaimer
+
+See [Origin](#origin) for the history of this project.
 
 **USE AT YOUR OWN RISK.** This project and the images it produces are provided
 "as is", without warranty of any kind, express or implied, including but not
