@@ -7,9 +7,10 @@ This project provides a script and CI pipeline to convert Ubuntu cloud images to
 ## Latest Build Artifacts
 
 Pre-built images are available as GitHub Actions artifacts from the latest workflow run.
-Download the image for your Ubuntu version from the **Artifacts** section at the bottom of the latest run:
 
-**[Download latest build artifacts →](https://github.com/miathedev/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml)**
+Download the image for your Ubuntu version from the Artifacts section at the bottom of the latest run:
+
+**[Download latest build artifacts](https://github.com/miathedev/ubuntu-cloud-images-lvm/actions/workflows/convert-to-lvm.yml)**
 
 | Image | Artifact name |
 | ----- | ------------- |
@@ -33,7 +34,10 @@ This image is not endorsed by or affiliated with Canonical Ltd.
 
 This project was originally published under [@bpmconsultag](https://github.com/bpmconsultag)
 (the original repository and org. is no longer public, so the public git history starts here).
-It is licensed under GPL-3.0 — see [LICENSE](LICENSE). Forking and modification are
+
+It is licensed under GPL-3.0 ([LICENSE](LICENSE)).
+
+Forking and modification are
 permitted under that license as long as the license and copyright notices are
 retained, which this repository does.
 
@@ -76,7 +80,7 @@ matching NVRAM entry.
 
 ### Machine Owner Key (MOK)
 
-A MOK is only required when booting **custom** (self-signed) kernels or DKMS
+A MOK is only required when booting custom (self-signed) kernels or DKMS
 modules under Secure Boot. It is not needed for the stock Ubuntu-signed kernel.
 
 Enable MOK generation with:
